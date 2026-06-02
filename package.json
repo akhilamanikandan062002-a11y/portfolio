@@ -1,0 +1,12 @@
+{
+  "name": "premium-interactive-portfolio",
+  "version": "1.0.0",
+  "description": "Premium interactive portfolio website for Akhila PM featuring a live-editor customizer and picture uploader.",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx -y browser-sync start --server --files \"*.html, *.css, *.js\""
+  },
+  "keywords": [],
+  "author": "Akhila PM",
+  "license": "ISC"
+}

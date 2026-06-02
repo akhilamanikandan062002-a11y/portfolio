@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO Meta Tags -->
+  <title>Akhila PM — Creative Developer & Designer</title>
+  <meta name="description" content="Professional portfolio of Akhila PM, featuring interactive design, modern web development projects, and technical skills. Customize and make it your own!">
+  <meta name="keywords" content="Akhila PM, Portfolio, Web Developer, Web Designer, Interactive Portfolio, Live Customizer">
+  <meta name="author" content="Akhila PM">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- GLOWING BACKGROUND ORBS -->
+  <div class="bg-glow-container">
+    <div class="bg-orb orb-primary" id="orb-1"></div>
+    <div class="bg-orb orb-secondary" id="orb-2"></div>
+    <div class="bg-orb orb-tertiary" id="orb-3"></div>
+  </div>
+
+  <!-- CUSTOM MOUSE CURSOR -->
+  <div class="custom-cursor-dot" id="cursor-dot"></div>
+  <div class="custom-cursor-outline" id="cursor-outline"></div>
+
+  <!-- HEADER & NAVIGATION -->
+  <nav id="navbar" class="navbar">
+    <div class="nav-brand">
+      <a href="#home" id="nav-logo-text" class="nav-logo-text">AKHILA PM</a>
+    </div>
+    
+    <div class="nav-menu-wrapper">
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link-item active">Home</a></li>
+        <li><a href="#about" class="nav-link-item">About</a></li>
+        <li><a href="#experience" class="nav-link-item">Experience</a></li>
+        <li><a href="#skills" class="nav-link-item">Skills</a></li>
+        <li><a href="#projects" class="nav-link-item">Projects</a></li>
+        <li><a href="#education" class="nav-link-item">Education</a></li>
+        <li><a href="#contact" class="nav-link-item">Contact</a></li>
+      </ul>
+
+      <!-- Controls -->
+      <div class="nav-controls">
+        <!-- Theme Toggle -->
+        <button class="theme-toggle-btn" id="theme-toggle" aria-label="Toggle visual theme">
+          <svg class="sun-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="moon-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <!-- Customizer Panel Trigger -->
+        <button class="customizer-trigger-btn" id="customizer-open-btn" aria-label="Open portfolio customizer">
+          <svg class="settings-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="3"></circle>
+            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+          </svg>
+          <span class="customizer-badge-pulse"></span>
+        </button>
+
+        <!-- Mobile Menu Toggle -->
+        <button class="mobile-menu-toggle-btn" id="mobile-menu-toggle" aria-label="Open navigation menu">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero-section" id="home">
+    <div class="hero-container">
+      <div class="hero-content">
+        <div class="hero-badge" id="hero-badge-elem">B.Voc Graduate & Administrator</div>
+        <h1 class="hero-title">
+         <span class="accent-text" id="hero-name-elem">Akhila PM</span>
+        </h1>
+        <h2 class="hero-subtitle" id="hero-role-elem">Office Administrator & Operations Coordinator</h2>
+        <p class="hero-description" id="hero-desc-elem">
+          Professional Office Administrator with 2 years of experience managing office operations and workflows at NextGen Pro Innovations & Edupark. Passionate about efficiency, coordination, and administrative systems.
+        </p>
+        <div class="hero-action-buttons">
+          <a href="#contact" class="btn btn-primary">Get In Touch</a>
+          <a href="#projects" class="btn btn-secondary">Explore Work</a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="visual-wrapper">
+          <!-- Glassmorphic card containing profile picture -->
+          <div class="profile-card-glass">
+            <div class="profile-avatar-container">
+              <!-- Default state uses a CSS Mesh Gradient representation, can be overwritten with uploaded image -->
+              <div class="default-avatar-gradient" id="profile-image-container">
+                <img id="profile-image-view" src="image.jpg" alt="Akhila PM Profile" class="profile-image-elem hidden">
+                <div class="gradient-overlay-inner" id="profile-image-placeholder">AP</div>
+              </div>
+            </div>
+            <div class="profile-card-details">
+              <h3 id="card-name-elem">Akhila PM</h3>
+              <p id="card-role-elem">Office Administrator</p>
+            </div>
+          </div>
+
+          <!-- Decorative Floating badges -->
+          <div class="floating-badge badge-top-right animate-float-slow">
+            <div class="badge-icon">⚡</div>
+            <div class="badge-text">
+              <span class="badge-title">Specialization</span>
+              <span class="badge-value" id="float-badge-1-val">office Administrative</span>
+            </div>
+          </div>
+
+          <div class="floating-badge badge-bottom-left animate-float">
+            <div class="badge-icon">🎓</div>
+            <div class="badge-text">
+              <span class="badge-title">Qualification</span>
+              <span class="badge-value" id="float-badge-2-val">B.Voc Graduate</span>
+            </div>
+          </div>
+
+          <!-- Outer rotating design rings -->
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT ME SECTION -->
+  <section class="about-section" id="about">
+    <div class="section-container">
+      <div class="section-header-block">
+        <span class="section-subtitle">Discovery</span>
+        <h2 class="section-title">About Me</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-content-card">
+          <p id="about-text-1">
+            I am a dedicated Office Administration professional with a B.Voc degree and two years of experience in administrative operations. I specialize in managing office workflows, maintaining records, handling documentation, coordinating schedules, and providing administrative support to ensure smooth day-to-day business operations.
+          </p>
+          <p id="about-text-2">
+            I am committed to delivering high-quality administrative support while continuously enhancing my professional knowledge and contributing to the success of the organization.
+          </p>
+        </div>
+
+        <div class="about-stats-grid">
+          <div class="stat-card">
+            <div class="stat-number" id="stat-1-num">2+</div>
+            <div class="stat-label" id="stat-1-lbl">Projects Completed</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number" id="stat-2-num">4+</div>
+            <div class="stat-label" id="stat-2-lbl">Tech Languages</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number" id="stat-3-num">A+</div>
+            <div class="stat-label" id="stat-3-lbl">Design Quality</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number" id="stat-4-num">100%</div>
+            <div class="stat-label" id="stat-4-lbl">Client Focus</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE TIMELINE SECTION -->
+  <section class="experience-section" id="experience">
+    <div class="section-container">
+      <div class="section-header-block">
+        <span class="section-subtitle">Professional Path</span>
+        <h2 class="section-title">Experience</h2>
+      </div>
+
+      <div class="timeline-container" id="experience-timeline">
+        <!-- Experience Node 1 -->
+        <div class="timeline-node">
+          <div class="timeline-badge">01</div>
+          <div class="timeline-card">
+            <div class="timeline-card-header">
+              <div>
+                <h3 class="timeline-role" id="exp-1-role">Office Administrator</h3>
+                <span class="timeline-company" id="exp-1-company">NextGen Pro Innovations & Edupark pvt.ltd</span>
+              </div>
+              <span class="timeline-date-tag" id="exp-1-date">2024-present</span>
+            </div>
+            <p class="timeline-description" id="exp-1-desc">
+              Supervised administrative operations, managed team workflows, coordinated documentation, handled billing schedules, and managed daily logs and communications to ensure seamless office business execution.
+            </p>
+          </div>
+        </div>
+
+        <!-- Experience Node 2 -->
+        <div class="timeline-node">
+          <div class="timeline-badge">02</div>
+          <div class="timeline-card">
+            <div class="timeline-card-header">
+              <div>
+                <h3 class="timeline-role" id="exp-2-role">Customer support</h3>
+                <span class="timeline-company" id="exp-2-company">Aabasoft,Infopark,Kakkanad</span>
+              </div>
+              <span class="timeline-date-tag" id="exp-2-date">2022 — 2023</span>
+            </div>
+            <p class="timeline-description" id="exp-2-desc">
+              Responded to customer and user inquiries through internal support channels.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS SECTION -->
+  <section class="skills-section" id="skills">
+    <div class="section-container">
+      <div class="section-header-block">
+        <span class="section-subtitle">Abilities</span>
+        <h2 class="section-title">Skills & Tech Stack</h2>
+      </div>
+
+        <!-- Skill Column 2: Advanced Design & AI -->
+        <div class="skill-category-card">
+          <div class="skill-category-header">
+            <div class="skill-category-icon">✨</div>
+            <h3 id="skill-cat-2-title">Office Administration Skills</h3>
+          </div>
+          <div class="skill-tags-list" id="skill-cat-2-tags">
+            <span class="skill-tag">Office Management</span>
+            <span class="skill-tag">Administrative Support</span>
+            <span class="skill-tag">Data Entry & Record Management</span>
+            <span class="skill-tag">Document Preparation & Filing</span>
+            <span class="skill-tag">Microsoft Office Suite(Word, Excel, PowerPoint,)</span>
+            <span class="skill-tag">Google Workspace (Docs, Sheets, Drive)</span>
+          </div>
+        </div>
+
+    </div>
+  </section>
+
+  <!-- PROJECTS SECTION -->
+  <section class="projects-section" id="projects">
+    <div class="section-container">
+      <div class="section-header-block">
+        <span class="section-subtitle">Showcase</span>
+        <h2 class="section-title">Featured Projects</h2>
+      </div>
+
+      <div class="projects-grid" id="projects-grid-elem">
+        <!-- Project Card 1 -->
+        
+          <div class="project-image-box">
+            <!-- Dynamic project image container -->
+            
+            <span class="project-number-tag">01</span>
+          </div>
+          <div class="project-info">
+            <h3 class="project-title" id="proj-1-title">Cake shop App:</h3>
+            <p class="project-desc" id="proj-1-desc">
+            Developed a full-stack web application for a cake shop, enabling customers to browse products, place orders, and manage their accounts. Built the backend using Python (Django) and MySQL for data management and order processing, while the frontend was developed with HTML, CSS, JavaScript, and Bootstrap to provide a responsive and user-friendly experience.
+            </p>
+            <div class="project-tech-row" id="proj-1-tech">
+              <span class="tech-badge">Python</span>
+              <span class="tech-badge">Django</span>
+              <span class="tech-badge">HTML/CSS</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project Card 2 -->
+        
+          
+    </div>
+  </section>
+
+  <!-- EDUCATION & CERTIFICATIONS -->
+  <section class="education-section" id="education">
+    <div class="section-container">
+      <div class="section-header-block">
+        <span class="section-subtitle">Studies & Learning</span>
+        <h2 class="section-title">Education & Credentials</h2>
+      </div>
+
+      <div class="edu-cert-grid">
+        <!-- Education column -->
+        <div class="edu-wrapper">
+          <h3 class="subsection-title">Degrees</h3>
+          <div class="edu-cards-list" id="education-cards-list">
+            <div class="edu-item-card">
+              <span class="edu-date">2019 — 2022</span>
+              <h4 class="edu-degree" id="edu-1-degree">Bachelor of Vocation (B.Voc) Graduation</h4>
+              <p class="edu-inst" id="edu-1-inst">B.Voc Web Technology Vimala College, Thrissur</p>
+            </div>
+            <div class="edu-item-card">
+              <span class="edu-date">2017 — 2019</span>
+              <h4 class="edu-degree" id="edu-2-degree">Higher Secondary Education (HSE)</h4>
+              <p class="edu-inst" id="edu-2-inst">Vocatiional Higher Secondary School Ramapuram School,Thrissur</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Certifications column -->
+        <div class="cert-wrapper">
+          <h3 class="subsection-title">Certifications</h3>
+          <div class="cert-cards-grid" id="certifications-cards-grid">
+            <div class="cert-item-card">
+              <span class="cert-domain-badge" id="cert-1-badge">Software Development</span>
+              <h4 class="cert-title" id="cert-1-title">Python Django</h4>
+              <p class="cert-issuer" id="cert-1-org">Nextgenpro Innovations & edupart pvt.ltd</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+            
+  <!-- CONTACT SECTION -->
+  <section class="contact-section" id="contact">
+    <div class="section-container">
+      <div class="contact-card-wrapper">
+        <div class="contact-card-info">
+          <span class="section-subtitle">Reach Out</span>
+          <h2 class="section-title">Let's Connect</h2>
+          <p class="contact-pitch">
+            Are you searching for an energetic developer with computer applications proficiency, or want to build a modern system together? Drop a line here!
+          </p>
+
+          <div class="contact-links-list">
+            <!-- Mail -->
+            <a href="mailto:akhilapm2004@gmail.com" class="contact-icon-link" id="contact-email-link">
+              <div class="icon-sphere">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+              </div>
+              <span class="link-label" id="contact-email-text">akhilapm2004@gmail.com</span>
+            </a>
+
+            <!-- LinkedIn -->
+            <a href="https://linkedin.com/in/akhila-pm" target="_blank" rel="noopener" class="contact-icon-link" id="contact-linkedin-link">
+              <div class="icon-sphere">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                  <rect x="2" y="9" width="4" height="12"></rect>
+                  <circle cx="4" cy="4" r="2"></circle>
+                </svg>
+              </div>
+              <span class="link-label">LinkedIn Profile</span>
+            </a>
+
+            <!-- GitHub -->
+            <a href="https://github.com/akhilapm" target="_blank" rel="noopener" class="contact-icon-link" id="contact-github-link">
+              <div class="icon-sphere">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                </svg>
+              </div>
+              <span class="link-label">GitHub Repository</span>
+            </a>
+          </div>
+        </div>
+
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-container">
+      <p>&copy; 2026 <span id="footer-name-elem">Akhila PM</span>. All Rights Reserved. Creative Web Engineering.</p>
+    </div>
+  </footer>
+
+
+  <!-- ==============================================
+       LIVE CUSTOMIZER OVERLAY DRAWER PANEL
+       ============================================== -->
+  <aside class="customizer-panel" id="customizer-panel">
+    <div class="customizer-header">
+      <div class="customizer-header-title">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="12" cy="12" r="3"></circle>
+          <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+        </svg>
+        <h3>Live Customizer</h3>
+      </div>
+      <button class="customizer-close-btn" id="customizer-close-btn" aria-label="Close Customizer">×</button>
+    </div>
+
+    <!-- Customizer Tabs Header -->
+    <div class="customizer-tabs">
+      <button class="customizer-tab-btn active" data-tab="tab-identity">Identity</button>
+      <button class="customizer-tab-btn" data-tab="tab-images">Pictures</button>
+      <button class="customizer-tab-btn" data-tab="tab-sections">Sections</button>
+      <button class="customizer-tab-btn" data-tab="tab-theme">Theme</button>
+      <button class="customizer-tab-btn" data-tab="tab-inbox" id="tab-inbox-btn">Inbox <span class="inbox-count" id="inbox-count-badge">0</span></button>
+    </div>
+
+    <!-- Customizer Scrollable Body -->
+    <div class="customizer-body">
+      
+      <!-- TAB 1: IDENTITY -->
+      <div class="customizer-tab-content active" id="tab-identity">
+        <h4 class="customizer-section-title">Identity & Hero Text</h4>
+        
+        <div class="customizer-input-group">
+          <label for="editor-name">Full Name</label>
+          <input type="text" id="editor-name" value="Akhila PM">
+        </div>
+
+        <div class="customizer-input-group">
+          <label for="editor-role">Main Job Role</label>
+          <input type="text" id="editor-role" value="Creative Web Developer & Digital Architect">
+        </div>
+
+        <div class="customizer-input-group">
+          <label for="editor-badge">Hero Badge Label</label>
+          <input type="text" id="editor-badge" value="Ready for Innovative Roles">
+        </div>
+
+        <div class="customizer-input-group">
+          <label for="editor-hero-desc">Hero Description</label>
+          <textarea id="editor-hero-desc" rows="4">I build high-performance, visually stunning web systems with focus on modern interactive user experiences. Passionate about transforming concepts into clean, functional code.</textarea>
+        </div>
+
+        <div class="customizer-input-group">
+          <label for="editor-email">Contact Email Address</label>
+          <input type="email" id="editor-email" value="akhilapm2004@gmail.com">
+        </div>
+      </div>
+
+      <!-- TAB 2: PICTURES (Crucial picture uploading feature!) -->
+      <div class="customizer-tab-content" id="tab-images">
+        <h4 class="customizer-section-title">Upload Profile & Project Images</h4>
+        
+        <div class="customizer-tip-box">
+          <strong>Tip:</strong> Uploaded images are resized & compressed automatically, and stored locally in your browser.
+        </div>
+
+        <!-- Hero Avatar Upload -->
+        <div class="customizer-upload-box">
+          <span class="upload-title">Hero Profile Photo</span>
+          <div class="upload-preview-row">
+            <div class="upload-thumbnail" id="avatar-upload-preview">
+              <span>AP</span>
+            </div>
+            <div class="upload-btn-wrapper">
+              <button class="btn-upload-trigger">Choose File</button>
+              <input type="file" id="upload-avatar-file" accept="image/*">
+            </div>
+          </div>
+          <button class="btn btn-ghost btn-sm" id="btn-reset-avatar" style="margin-top: 8px;">Reset Profile Photo</button>
+        </div>
+
+        <!-- Project 1 Image -->
+        <div class="customizer-upload-box">
+          <span class="upload-title">Project 1 Image (cake shop)</span>
+          <div class="upload-preview-row">
+            <div class="upload-thumbnail thumbnail-wide" id="proj-1-upload-preview">
+              <span>🏭</span>
+            </div>
+            <div class="upload-btn-wrapper">
+              <button class="btn-upload-trigger">Choose File</button>
+              <input type="file" id="upload-proj-1-file" accept="image/*">
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 Image -->
+        <div class="customizer-upload-box">
+          <span class="upload-title">Project 2 Image (smart farm)</span>
+          <div class="upload-preview-row">
+            <div class="upload-thumbnail thumbnail-wide" id="proj-2-upload-preview">
+              <span>🎨</span>
+            </div>
+            <div class="upload-btn-wrapper">
+              <button class="btn-upload-trigger">Choose File</button>
+              <input type="file" id="upload-proj-2-file" accept="image/*">
+            </div>
+          </div>
+        </div>
+
+      
+
+      <!-- TAB 3: SECTIONS CONTENT -->
+      <div class="customizer-tab-content" id="tab-sections">
+        <!-- About Section -->
+        <h4 class="customizer-section-title">About Me Section</h4>
+        <div class="customizer-input-group">
+          <label for="editor-about-1">Bio Paragraph 1</label>
+          <textarea id="editor-about-1" rows="3"></textarea>
+        </div>
+        <div class="customizer-input-group">
+          <label for="editor-about-2">Bio Paragraph 2</label>
+          <textarea id="editor-about-2" rows="3"></textarea>
+        </div>
+
+        <!-- Stats Section -->
+        <h4 class="customizer-section-title">Stats Grid</h4>
+        <div class="customizer-row">
+          <div class="customizer-input-group">
+            <label for="editor-stat-1-num">Stat 1 Num</label>
+            <input type="text" id="editor-stat-1-num">
+          </div>
+          <div class="customizer-input-group">
+            <label for="editor-stat-1-lbl">Stat 1 Label</label>
+            <input type="text" id="editor-stat-1-lbl">
+          </div>
+        </div>
+        <div class="customizer-row">
+          <div class="customizer-input-group">
+            <label for="editor-stat-2-num">Stat 2 Num</label>
+            <input type="text" id="editor-stat-2-num">
+          </div>
+          <div class="customizer-input-group">
+            <label for="editor-stat-2-lbl">Stat 2 Label</label>
+            <input type="text" id="editor-stat-2-lbl">
+          </div>
+        </div>
+
+        <!-- Projects Details -->
+        <h4 class="customizer-section-title">Project Titles & Descs</h4>
+        <div class="customizer-fieldset">
+          <legend>Project 1</legend>
+          <div class="customizer-input-group">
+            <label for="editor-proj-1-title">Title</label>
+            <input type="text" id="editor-proj-1-title">
+          </div>
+          <div class="customizer-input-group">
+            <label for="editor-proj-1-desc">Description</label>
+            <textarea id="editor-proj-1-desc" rows="2"></textarea>
+          </div>
+        </div>
+
+        <div class="customizer-fieldset">
+          <legend>Project 2</legend>
+          <div class="customizer-input-group">
+            <label for="editor-proj-2-title">Title</label>
+            <input type="text" id="editor-proj-2-title">
+          </div>
+          <div class="customizer-input-group">
+            <label for="editor-proj-2-desc">Description</label>
+            <textarea id="editor-proj-2-desc" rows="2"></textarea>
+          </div>
+        </div>
+
+        <div class="customizer-fieldset">
+          <legend>Project 3</legend>
+          <div class="customizer-input-group">
+            <label for="editor-proj-3-title">Title</label>
+            <input type="text" id="editor-proj-3-title">
+          </div>
+          <div class="customizer-input-group">
+            <label for="editor-proj-3-desc">Description</label>
+            <textarea id="editor-proj-3-desc" rows="2"></textarea>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 4: THEME -->
+      <div class="customizer-tab-content" id="tab-theme">
+        <h4 class="customizer-section-title">Color Palette & Theme Options</h4>
+
+        <div class="customizer-input-group">
+          <label for="editor-accent-hue">Accent Color (Hue Slider)</label>
+          <input type="range" id="editor-accent-hue" min="0" max="360" value="270" class="hue-slider">
+          <div class="hue-preview-bar"></div>
+        </div>
+
+        <div class="customizer-input-group">
+          <label>Theme Style</label>
+          <div class="theme-preset-buttons">
+            <button class="btn btn-sm btn-preset active" data-hue="270" data-theme="dark">Neon Purple</button>
+            <button class="btn btn-sm btn-preset" data-hue="180" data-theme="dark">Cyber Teal</button>
+            <button class="btn btn-sm btn-preset" data-hue="150" data-theme="dark">Forest Emerald</button>
+            <button class="btn btn-sm btn-preset" data-hue="15" data-theme="dark">Luxury Amber</button>
+            <button class="btn btn-sm btn-preset" data-hue="330" data-theme="dark">Electric Rose</button>
+          </div>
+        </div>
+
+        <div class="customizer-input-group">
+          <label for="editor-cursor-toggle">Custom Hover Dot Cursor</label>
+          <label class="switch-container">
+            <input type="checkbox" id="editor-cursor-toggle" checked>
+            <span class="slider-switch"></span>
+          </label>
+        </div>
+
+        <div class="customizer-input-group">
+          <label for="editor-blur-strength">Glassmorphism Blur Strength (px)</label>
+          <input type="range" id="editor-blur-strength" min="0" max="40" value="16">
+        </div>
+      </div>
+
+      <!-- TAB 5: INBOX (Message Inbox Dashboard) -->
+      <div class="customizer-tab-content" id="tab-inbox">
+        <h4 class="customizer-section-title">Contact Messages Received</h4>
+        <p class="inbox-sub-desc">Messages submitted using the contact form on this website are saved here in your local dashboard.</p>
+        
+        <div class="inbox-messages-list" id="inbox-messages-list">
+          <!-- Dynamically populated or showing empty message -->
+          <div class="inbox-empty-message">No messages received yet. Submit a test message on the contact form!</div>
+        </div>
+        
+        <button class="btn btn-secondary btn-sm" id="btn-clear-inbox" style="margin-top: 15px;">Clear Inbox</button>
+      </div>
+
+    </div>
+
+    <!-- Customizer Actions Footer -->
+    <div class="customizer-footer">
+      <button class="btn btn-secondary" id="btn-reset-all">Reset All</button>
+      <button class="btn btn-primary" id="btn-export-portfolio">Export Portfolio</button>
+    </div>
+  </aside>
+
+  <!-- TOAST NOTIFICATION CONTAINER -->
+  <div class="toast-notification" id="toast-notif">
+    <div class="toast-icon">✓</div>
+    <div class="toast-text" id="toast-text">Message Saved to local Inbox!</div>
+  </div>
+
+  <!-- Script -->
+  <script src="script.js"></script>
+</body>
+</html>
