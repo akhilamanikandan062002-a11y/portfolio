@@ -14,7 +14,7 @@ document.addEventListener('DOMContentLoaded', () => {
       role: "Office Administrator & Operations Coordinator",
       badge: "B.Voc Graduate & Administrator",
       heroDesc: "Professional Office Administrator with 2 years of experience managing office operations and workflows at NextGen Pro Innovations & Edupark. Passionate about efficiency, coordination, and administrative systems.",
-      email: "akhilapm2004@gmail.com"
+      email: "akhilamanikandan062002@gmail.com"
     },
     images: {
       avatar: "", // empty means use CSS gradient
